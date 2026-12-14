@@ -1,0 +1,5 @@
+﻿Zusatzfeld;Datentyp;Zweck;Optionen
+Betrag;Währung;Bruttobetrag mit Währung;
+Fällig am;Datum;Zahlungsfrist;
+Zahlungsstatus;Auswählen;Stand der Zahlung;offen, bezahlt, strittig
+Rechnungsnummer;Text;Abgleich mit der Buchhaltung;

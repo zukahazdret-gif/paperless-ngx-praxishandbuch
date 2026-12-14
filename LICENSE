@@ -1,0 +1,31 @@
+MIT License
+
+Copyright (c) 2026 Hazdret Zuka, Begleit-Ablage zu „Paperless-ngx: Das Praxishandbuch“
+
+Diese Lizenz gilt für die Skripte, Konfigurationen und Ablagepläne in dieser
+Ablage. Die Texte des Buches „Paperless-ngx: Das Praxishandbuch“ sind hiervon
+NICHT erfasst und bleiben urheberrechtlich geschützt. Ebenfalls nicht
+erfasst ist Paperless-ngx selbst mit seinen Docker-Images; dafür gelten die
+Bedingungen des Projekts (GPL-3.0) und der jeweiligen Images.
+Die Dateien im Ordner kapitel-05-installation sind aus den offiziellen
+Compose-Vorlagen des Projekts Paperless-ngx abgeleitet (Ordner docker/compose
+im Repository paperless-ngx/paperless-ngx) und nur in Port, Einstellungen und
+Kommentaren angepasst; für sie gilt die Lizenz des Projekts Paperless-ngx.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

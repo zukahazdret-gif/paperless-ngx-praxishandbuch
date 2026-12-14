@@ -1,0 +1,34 @@
+# Umgebung und Geheimnisse, NIEMALS hochladen
+.env
+.env.*
+!kapitel-05-installation/.env
+*.local
+*.local.json
+
+# Daten einer laufenden Installation (liegen neben docker-compose.yml)
+consume/
+export/
+data/
+media/
+pgdata/
+
+# Ausgaben der Skripte
+dokument_*.pdf
+Belege-*/
+liste.csv
+webhook_eingang.log
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Logs
+*.log
+
+# Editor und Betriebssystem
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

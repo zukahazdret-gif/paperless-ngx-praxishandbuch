@@ -1,0 +1,5 @@
+﻿Zusatzfeld;Datentyp;Hinweis
+Betrag;Währung;Standardwährung im Test EUR, ein einzelnes Dokument darf eine andere Währung tragen
+Garantie bis;Datum;
+Vertragsende;Datum;
+Aufbewahren bis;Datum;beim Prüfen eintragen, eine gespeicherte Ansicht zeigt alles mit abgelaufenem Datum

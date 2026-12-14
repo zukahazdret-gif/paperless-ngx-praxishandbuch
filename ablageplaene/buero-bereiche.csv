@@ -1,0 +1,4 @@
+﻿Bereich;Beispiele;Wer bearbeitet;Wer sieht;Pfad filtern;Eigentümer;Weitere Rechte
+Verwaltung;Rechnungen, Verträge, Behörden;Empfang, Leitung;Empfang, Leitung;*/Verwaltung/*;dkeller;Bearbeiten: Empfang
+Praxis;Hygieneplan, Geräte, Schulungen;Empfang, Leitung;alle;*/Praxis/*;dkeller;Bearbeiten: Empfang, Anzeigen: Team
+Personal;Arbeitsverträge, Lohnabrechnungen;nur Leitung;nur Leitung;*/Personal/*;dkeller;keine

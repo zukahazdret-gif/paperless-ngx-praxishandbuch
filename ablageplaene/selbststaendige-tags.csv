@@ -1,0 +1,8 @@
+﻿Tag;Hinweis;Posteingangs-Tag
+Posteingang;Arbeitsliste für neue Dokumente;ja
+Betrieb;nur nötig, wenn Betrieb und Privat im selben Archiv liegen;nein
+Privat;nur nötig, wenn Betrieb und Privat im selben Archiv liegen;nein
+Fahrzeug;;nein
+Büro;;nein
+Reise;;nein
+Steuerberatung;;nein
