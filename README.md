@@ -2,7 +2,10 @@
 
 Diese Ablage gehört zum Buch „Paperless-ngx: Das Praxishandbuch“ von Hazdret Zuka. Sie enthält die Vorlage für die Installation mit Docker Compose, die Python-Skripte aus dem Buch und die Ablagepläne zum Übernehmen. Du musst also nichts abtippen.
 
-Das Buch gibt es als Taschenbuch und als Kindle-Ausgabe bei Amazon, unter dem Titel „Paperless-ngx: Das Praxishandbuch“.
+Das Buch gibt es als Taschenbuch und als Kindle-Ausgabe bei Amazon:
+
+- Taschenbuch: https://www.amazon.de/dp/B0HW5SPT53
+- Kindle: https://www.amazon.de/dp/B0HTK9WLRL
 
 ## Stand
 
@@ -168,7 +171,12 @@ Hast du einen Fehler gefunden oder läuft etwas mit einer neueren Version nicht 
 
 ## Eine Bitte
 
-Wenn dir das Buch geholfen hat, schreib ein paar Sätze als Bewertung bei Amazon. Das Buch erscheint im Selbstverlag, ob andere es finden, hängt vor allem an diesen Bewertungen. Fehler im Buch meldest du am besten als Issue, siehe oben. Dort werden sie korrigiert und im Changelog vermerkt.
+Wenn dir das Buch geholfen hat, schreib ein paar Sätze als Bewertung bei Amazon. Das Buch erscheint im Selbstverlag, ob andere es finden, hängt vor allem an diesen Bewertungen.
+
+- Bewertung zum Taschenbuch: https://www.amazon.de/review/create-review?asin=B0HW5SPT53
+- Bewertung zur Kindle-Ausgabe: https://www.amazon.de/review/create-review?asin=B0HTK9WLRL
+
+Fehler im Buch meldest du am besten als Issue, siehe oben. Dort werden sie korrigiert und im Changelog vermerkt.
 
 ## Lizenzen
 
